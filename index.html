@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://cnw2026.com/ai/">
+<title>NW AI Garage｜小規模事業者のための AI 導入サポート</title>
+<meta name="description" content="NW AI Garage は、小規模事業者のための AI 導入サポートです。担当者が隣に座って一緒に設定し、AI が仕事の中で動くところまで見届けます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NW AI Garage">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://cnw2026.com/ai/">
+<meta property="og:title" content="NW AI Garage｜小規模事業者のための AI 導入サポート">
+<meta property="og:description" content="担当者が隣に座って一緒に設定し、AI が仕事の中で動くところまで見届けます。無料モニター先着2社募集中（2026年12月31日まで）。">
+<meta property="og:image" content="https://cnw2026.com/ai/media/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141414; --sub:#5f5f5f; --mute:#9a9a9a; --line:#e7e5e1;
+  --bg:#ffffff; --alt:#faf9f7; --card:#f2f1ee; --dark:#121212;
+  --acc:#E0702A; --acc2:#2D5BD3;
+  --grad:linear-gradient(120deg,#F29A4A 0%,#E0702A 45%,#2D5BD3 100%);
+  --w:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 32px}
+.en{font-family:Inter,"Noto Sans JP",sans-serif}
+.eyebrow{font-family:Inter,sans-serif;font-size:13px;font-weight:500;color:var(--acc);letter-spacing:.02em}
+h2.h{font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.45;margin-top:6px;letter-spacing:.01em}
+.lead{color:var(--sub);font-size:15px;margin-top:14px;max-width:640px}
+section{padding:110px 0}
+.bg-alt{background:var(--alt)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:999px;padding:13px 26px;font-size:14px;font-weight:700;transition:opacity .2s}
+.btn:hover{opacity:.8}
+.btn.white{background:#fff;color:var(--ink)}
+.btn .arr{font-family:Inter;font-weight:600}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(12px);-webkit-backdrop-filter:saturate(1.6) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-color:var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Inter;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.mark{display:flex;align-items:flex-end;gap:3px;height:22px}
+.mark i{display:block;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.mark b{display:block;width:18px;height:22px;background:var(--grad);clip-path:polygon(0 100%,100% 0,100% 100%)}
+.mark s{display:block;width:5px;height:22px;background:var(--ink);border-radius:1px}
+nav.gn{display:flex;gap:28px;font-size:13px;color:var(--sub)}
+nav.gn a:hover{color:var(--ink)}
+.hd .btn{padding:10px 20px;font-size:13px}
+
+/* hero */
+.hero{position:relative;padding:0;overflow:hidden}
+.hero-copy{position:relative;z-index:3;padding-top:64px}
+.hero h1{font-size:clamp(32px,4.6vw,54px);font-weight:700;line-height:1.38;letter-spacing:.01em}
+.hero h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{margin-top:20px;color:var(--sub);font-size:15px;max-width:520px}
+.hero-cta{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero-cta .link{font-size:14px;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.hero-visual{position:relative;margin-top:-120px;z-index:1}
+.hero-visual img{width:100%;height:auto;aspect-ratio:2752/1536;object-fit:cover;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 22%);mask-image:linear-gradient(to bottom,transparent 0%,#000 22%)}
+.bubble{position:absolute;transform:translate(-50%,-100%);background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap;letter-spacing:.04em;box-shadow:0 6px 18px rgba(0,0,0,.12);animation:float 5s ease-in-out infinite}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-5px;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.bubble.ai{background:#fff;color:var(--ink)}
+.bubble.ai::after{border-top-color:#fff}
+.bubble.ai span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes float{0%,100%{transform:translate(-50%,-100%)}50%{transform:translate(-50%,calc(-100% - 6px))}}
+
+/* notice */
+.notice{background:var(--ink);color:#fff}
+.notice .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.notice p{font-size:14px}
+.notice p b{display:inline-block;background:var(--grad);border-radius:999px;padding:2px 12px;margin-right:12px;font-size:12px}
+.notice a{font-size:13px;font-weight:700;border-bottom:1px solid #fff}
+
+/* worries */
+.worries{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.worries div{padding:26px 22px 4px 0;border-right:1px solid var(--line);margin-right:22px}
+.worries div:last-child{border-right:0;margin-right:0}
+.worries .n{font-family:Inter;font-size:12px;color:var(--mute)}
+.worries h3{font-size:16px;margin-top:6px}
+.worries p{font-size:13px;color:var(--sub);margin-top:6px}
+
+/* concept tabs */
+.tabs{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.tab{all:unset;cursor:pointer;padding:24px 28px;border-right:1px solid var(--line);background:#fff;transition:background .25s}
+.tab:last-child{border-right:0}
+.tab .t-ja{font-size:13px;color:var(--sub);font-weight:500}
+.tab .t-en{font-family:Inter;font-size:30px;font-weight:700;letter-spacing:-.02em;margin-top:2px;color:#c9c7c2;transition:color .25s}
+.tab[aria-selected=true]{background:var(--alt)}
+.tab[aria-selected=true] .t-en{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.panel{display:none;grid-template-columns:1fr 1.1fr;gap:56px;margin-top:48px;align-items:start}
+.panel.on{display:grid;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel h3{font-size:26px;line-height:1.5}
+.panel p{color:var(--sub);font-size:15px;margin-top:14px}
+.panel ol{list-style:none;border-top:1px solid var(--line)}
+.panel li{display:flex;gap:22px;padding:20px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:16px;align-items:baseline}
+.panel li .en{font-size:13px;color:var(--acc);font-weight:600}
+.panel li small{display:block;font-weight:400;color:var(--sub);font-size:13px;margin-top:2px}
+
+/* service steps */
+.overview{margin-top:44px;border-radius:20px;overflow:hidden;position:relative}
+.overview img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.overview .tag{position:absolute;background:#fff;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.step{display:grid;grid-template-columns:300px 1fr;gap:48px;padding:64px 0;border-top:1px solid var(--line)}
+.step:first-of-type{margin-top:64px}
+.step .eyebrow{letter-spacing:.06em}
+.step h3{font-size:28px;line-height:1.4;margin-top:6px}
+.step .txt p{color:var(--sub);font-size:14px;margin-top:14px}
+.step .price{margin-top:18px;font-size:14px;font-weight:700}
+.step .price em{font-style:normal;font-size:20px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.media{border-radius:20px;overflow:hidden;background:var(--card);aspect-ratio:16/9;position:relative}
+.media video{width:100%;height:100%;object-fit:cover}
+.media .cap{position:absolute;left:16px;bottom:14px;background:rgba(18,18,18,.72);color:#fff;font-size:12px;padding:5px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.carousel-wrap{grid-column:2;min-width:0}
+.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 0 6px;scrollbar-width:none}
+.carousel::-webkit-scrollbar{display:none}
+.mcard{flex:0 0 230px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.mcard .k{font-family:Inter;font-size:12px;color:var(--mute)}
+.mcard h4{font-size:15px;margin-top:6px;line-height:1.5}
+.mcard p{font-size:12.5px;color:var(--sub);margin-top:8px;line-height:1.7}
+.mcard .p{margin-top:12px;font-weight:700;font-size:15px}
+.mcard .p small{font-weight:400;color:var(--mute);font-size:11px}
+
+/* two ways (dark cards) */
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.dcard{background:var(--dark);color:#fff;border-radius:20px;padding:60px 30px 30px;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.dcard .no{position:absolute;top:22px;left:30px;font-family:Inter;font-size:12px;color:#8a8a8a}
+.dcard .glow{position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:var(--grad);filter:blur(60px);opacity:.45}
+.dcard .big{font-family:Inter;font-size:42px;font-weight:700;letter-spacing:-.02em;line-height:1.1;position:relative}
+.dcard h3{font-size:17px;margin-top:8px;position:relative}
+.dcard p{font-size:13.5px;color:#bdbdbd;margin-top:10px;position:relative}
+.dcard .fee{margin-top:18px;padding-top:16px;border-top:1px solid #2c2c2c;font-size:14px;font-weight:700;position:relative}
+.note{font-size:12.5px;color:var(--sub);margin-top:18px}
+
+/* price lists */
+.plists{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px}
+.plist h3{font-size:16px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:150px 1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.row:first-of-type{border-top:1px solid var(--line)}
+.row b{font-weight:700}
+.row span{color:var(--sub);font-size:13px}
+.row .v{font-weight:700;white-space:nowrap;text-align:right}
+.row .v small{display:block;font-weight:400;font-size:11px;color:var(--mute)}
+
+/* in operation */
+.sechead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.arrows{display:flex;gap:8px}
+.arrows button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:Inter;transition:opacity .2s}
+.arrows button:disabled{background:#cfcdc8;cursor:default}
+.ops{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:6px;scrollbar-width:none}
+.ops::-webkit-scrollbar{display:none}
+.op{flex:0 0 268px;scroll-snap-align:start;background:#fff;border-radius:18px;padding:24px;border:1px solid var(--line);display:flex;flex-direction:column;min-height:230px}
+.op .freq{display:inline-block;font-size:11px;font-weight:700;color:var(--acc);border:1px solid #f1c9a8;border-radius:999px;padding:2px 10px;align-self:flex-start}
+.op h4{font-size:17px;margin-top:14px;line-height:1.5}
+.op p{font-size:13px;color:var(--sub);margin-top:8px}
+.op .bar{margin-top:auto;height:3px;border-radius:3px;background:var(--grad);opacity:.85;width:40px}
+
+/* promises */
+.proms{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.proms .dcard{min-height:300px;padding:52px 24px 24px}
+.proms .dcard .no{left:24px}
+.proms .dcard .big{font-size:28px}
+.proms .dcard h3{font-size:15px}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(6,1fr);margin-top:44px;border-top:1px solid var(--line)}
+.flow div{padding:22px 16px 0 0;position:relative}
+.flow div::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.flow div:first-child::before{background:var(--acc)}
+.flow .en{font-size:12px;color:var(--mute)}
+.flow h4{font-size:16px;margin-top:2px}
+.flow p{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.7}
+
+/* faq */
+.faq{margin-top:40px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:15.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:Inter;font-size:22px;font-weight:400;transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding:0 44px 24px 0;color:var(--sub);font-size:14px}
+
+/* monitor */
+.mon{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;margin-top:8px}
+.mon .badge{display:inline-block;background:var(--grad);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:4px 14px}
+.mon h2{margin-top:14px}
+.mon dl{border-top:1px solid var(--line)}
+.mon dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mon dt{font-weight:700}
+.mon dd{color:var(--sub)}
+.placeholder{margin-top:16px;font-size:12px;color:var(--mute);border:1px dashed #d6d3cd;border-radius:10px;padding:10px 14px;display:inline-block}
+
+
+/* form */
+.apply{margin-top:56px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px}
+.apply h3{font-size:20px}
+.apply .sub{font-size:13px;color:var(--sub);margin-top:6px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-top:24px}
+.fgrid .full{grid-column:1/-1}
+.fgrid label{display:block;font-size:13px;font-weight:700}
+.fgrid label em{font-style:normal;font-size:11px;color:#fff;background:var(--acc);border-radius:4px;padding:1px 6px;margin-left:6px;font-weight:700}
+.fgrid label i{font-style:normal;font-size:11px;color:var(--mute);margin-left:6px;font-weight:400}
+.fgrid input[type=text],.fgrid input[type=email],.fgrid input[type=tel],.fgrid select,.fgrid textarea{width:100%;margin-top:6px;font:inherit;font-size:15px;padding:12px 14px;border:1px solid #d9d6d0;border-radius:10px;background:#fff;color:var(--ink)}
+.fgrid textarea{min-height:120px;resize:vertical}
+.fgrid input:focus,.fgrid select:focus,.fgrid textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.choices label{font-weight:500;font-size:13.5px;border:1px solid #d9d6d0;border-radius:999px;padding:8px 14px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.choices input{accent-color:var(--acc)}
+.choices label:has(input:checked){border-color:var(--ink);background:var(--alt)}
+.gotcha{position:absolute;left:-9999px}
+.fsubmit{margin-top:24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.fsubmit button{border:0;cursor:pointer;font:inherit}
+.fsubmit button:disabled{opacity:.5;cursor:default}
+.fstatus{font-size:14px;font-weight:700}
+.fstatus[data-state=ok]{color:#1f7a3f}.fstatus[data-state=ng]{color:#b3261e}
+.fnote{font-size:12px;color:var(--sub);margin-top:14px}
+.fnote a{text-decoration:underline}
+@media (max-width:900px){.apply{padding:22px 18px}.fgrid{grid-template-columns:1fr}}
+
+/* final cta */
+.final{position:relative;color:#fff;overflow:hidden;padding:130px 0;background:#0b1020}
+.final video,.final .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.final::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,26,.85) 0%,rgba(8,12,26,.55) 45%,rgba(8,12,26,0) 75%)}
+.final .wrap{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.final h2{font-size:clamp(26px,3.2vw,36px);line-height:1.45}
+.final p{color:#c7cbd6;font-size:14.5px;margin-top:12px}
+
+/* footer */
+footer{background:var(--alt);padding:64px 0 28px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft p{font-size:13px;color:var(--sub);margin-top:14px}
+.ft h5{font-size:13px;margin-bottom:12px}
+.ft ul{list-style:none;font-size:13px;color:var(--sub);line-height:2.3}
+.ft .btn{margin-top:20px;padding:11px 22px;font-size:13px}
+.copy{display:flex;justify-content:space-between;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--mute);flex-wrap:wrap;gap:8px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .wrap{padding:0 20px}
+  section{padding:80px 0}
+  nav.gn{display:none}
+  .hero-copy{padding-top:40px}
+  .hero-visual{margin-top:-20px}
+  .hero-visual img{aspect-ratio:4/3;object-position:62% 50%}
+  .bubble{font-size:10.5px;padding:4px 9px}
+  .bubble.hide-sp{display:none}
+  .worries{grid-template-columns:1fr 1fr}
+  .worries div{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding:20px 12px 16px 0}
+  .tabs{border-radius:16px}
+  .tab{padding:16px 14px}
+  .tab .t-en{font-size:20px}
+  .tab .t-ja{font-size:11.5px}
+  .panel{grid-template-columns:1fr;gap:24px}
+  .panel h3{font-size:21px}
+  .overview img{aspect-ratio:4/3}
+  .overview .tag{font-size:10.5px;padding:4px 10px}
+  .step{grid-template-columns:1fr;gap:22px;padding:48px 0}
+  .step h3{font-size:23px}
+  .carousel-wrap{grid-column:1}
+  .ways,.plists{grid-template-columns:1fr;gap:16px}
+  .plists{gap:40px}
+  .dcard{min-height:260px}
+  .dcard .big{font-size:34px}
+  .proms{grid-template-columns:1fr 1fr;gap:12px}
+  .proms .dcard{min-height:250px;padding:46px 16px 18px}
+  .proms .dcard .no{left:18px}
+  .proms .dcard .big{font-size:21px}
+  .proms .dcard h3{font-size:13.5px}
+  .proms .dcard p{font-size:12px}
+  .row{grid-template-columns:1fr auto;gap:4px 12px}
+  .row span{grid-column:1/-1;grid-row:2}
+  .flow{grid-template-columns:1fr 1fr;row-gap:28px}
+  .mon{grid-template-columns:1fr;gap:28px}
+  .mon dl div{grid-template-columns:96px 1fr;gap:10px;font-size:13.5px}
+  .final{padding:90px 0}
+  .final h2{font-size:23px}
+  .final::after{background:linear-gradient(180deg,rgba(8,12,26,.75),rgba(8,12,26,.55))}
+  .worries{grid-template-columns:1fr}
+  .worries div{padding:18px 0 14px}
+  .ft{grid-template-columns:1fr 1fr}
+  .ft>div:first-child{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){.bubble{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+<script src="/js/analytics.js" defer></script>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap hd">
+    <a href="#" class="logo" aria-label="NW AI Garage"><span class="mark" aria-hidden="true"><i></i><b></b><s></s></span>NW AI Garage</a>
+    <nav class="gn">
+      <a href="#concept">Garageとは</a><a href="#service">サービス</a><a href="#price">料金</a><a href="#ops">私たちの実例</a><a href="#faq">よくある質問</a>
+    </nav>
+    <a href="#monitor" class="btn">無料モニターに申し込む</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-copy">
+    <h1>御社の仕事に、<br><span class="g">AI を入れて動かす。</span></h1>
+    <p class="sub">NW AI Garage（エヌダブリュー・エーアイ・ガレージ）は、小規模事業者のための AI 導入サポートです。担当者が隣に座って一緒に設定し、AI が仕事の中で動くところまで見届けます。</p>
+    <div class="hero-cta">
+      <a href="#monitor" class="btn">無料で体験する <span class="arr">→</span></a>
+      <a href="#price" class="link">料金を見る</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img src="media/hero.jpg" alt="明るい工房で、担当者と AI が小さなお店の方の作業を手伝っているイメージ（AI で生成）" width="2000" height="1116">
+    <span class="bubble ai" style="left:48%;top:38%"><span>AI 社員</span></span>
+    <span class="bubble" style="left:60%;top:66%">担当者が隣で設定</span>
+    <span class="bubble hide-sp" style="left:17%;top:57%">カフェ</span>
+    <span class="bubble hide-sp" style="left:35%;top:36%">花屋</span>
+    <span class="bubble hide-sp" style="left:81%;top:22%">工房</span>
+    <span class="bubble" style="left:77%;top:60%">サロン・士業</span>
+  </div>
+</section>
+
+<div class="notice">
+  <div class="wrap">
+    <p><b>先着2社</b>無料モニター募集中：2026年12月31日までのお申し込みで、LP の作成・公開を無料でお受けします。</p>
+    <a href="#monitor">条件を見る →</a>
+  </div>
+</div>
+
+<!-- WORRIES -->
+<section>
+  <div class="wrap rv">
+    <div class="eyebrow">Problems</div>
+    <h2 class="h">毎日の「手が回らない」を、AI で減らしませんか。</h2>
+    <div class="worries">
+      <div><span class="n">01</span><h3>メールの返事に追われる</h3><p>問い合わせや連絡の返事で、本業の時間が削られている。</p></div>
+      <div><span class="n">02</span><h3>SNS が続かない</h3><p>投稿したほうがいいのは分かっているけれど、作る時間がない。</p></div>
+      <div><span class="n">03</span><h3>問い合わせを取りこぼす</h3><p>ホームページから来た連絡に、気づくのが遅れてしまう。</p></div>
+      <div><span class="n">04</span><h3>AI を仕事に使えていない</h3><p>学んだり試したりしたけれど、毎日の仕事にはつながっていない。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCEPT -->
+<section id="concept" class="bg-alt">
+  <div class="wrap rv">
+    <div class="eyebrow">Concept</div>
+    <h2 class="h">「学ぶ」ではなく、「入れて、動かして、続ける」。</h2>
+    <p class="lead">Garage（ガレージ）は、手を動かして作る場所。講座で使い方を覚えるのではなく、御社の仕事そのものに AI の仕組みを組み込みます。</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-p="p1"><div class="t-ja">入れる</div><div class="t-en">Install</div></button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p2"><div class="t-ja">動かす</div><div class="t-en">Run</div></button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p3"><div class="t-ja">続ける</div><div class="t-en">Keep</div></button>
+    </div>
+
+    <div class="panel on" id="p1">
+      <div><h3>まずは、お客さまの入口を整える。</h3><p>体験の場で、お困りごとを伺いながら LP（1枚のホームページ）のたたき台をその場で作ります。今のドメインはそのまま活かせます。</p></div>
+      <ol><li><span class="en">01</span><div>60〜90分の体験<small>その場で LP のたたき台をお見せします</small></div></li><li><span class="en">02</span><div>LP の仕上げ・公開<small>問い合わせフォームつき。サーバー代は無料</small></div></li><li><span class="en">03</span><div>問い合わせの返事の下書き<small>AI が下書きし、送るのは御社の確認後</small></div></li></ol>
+    </div>
+    <div class="panel" id="p2">
+      <div><h3>人を増やさずに、毎日の作業を回す。</h3><p>SNS の投稿づくりや、お客さまへの返事・予約・お知らせを AI に任せ、御社は確認するだけにします。</p></div>
+      <ol><li><span class="en">01</span><div>SNS の自動投稿<small>Instagram・X・YouTube などの投稿づくりと予約</small></div></li><li><span class="en">02</span><div>LINE で顧客フォロー<small>自動の返事・予約・定期的なお知らせ</small></div></li><li><span class="en">03</span><div>社内の作業の自動化<small>日報・集計・書類づくりなど、ご相談に応じて</small></div></li></ol>
+    </div>
+    <div class="panel" id="p3">
+      <div><h3>作って終わりにしない。</h3><p>AI やサービスの仕様は変わります。動かなくなったときの対応や、小さな直し・足しを、月額またはスポットでお受けします。</p></div>
+      <ol><li><span class="en">01</span><div>月額フォロー<small>月2万円〜。現地つきのプランもあります</small></div></li><li><span class="en">02</span><div>スポット相談<small>困ったときに1回2万円</small></div></li><li><span class="en">03</span><div>使い方の手順書<small>社員の方にも引き継げる形でお渡しします</small></div></li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE -->
+<section id="service">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Service</div>
+      <h2 class="h">体験から、導入、そのあとまで。</h2>
+      <p class="lead">一社一社のお仕事に合わせて、必要なものだけを、小さく始めて段階的に広げます。</p>
+      <div class="overview">
+        <img src="media/overview.jpg" alt="相談の場所・作業の机・オンラインの部屋がある工房のイメージ（AI で生成）">
+        <span class="tag" style="left:85%;top:70%">相談</span>
+        <span class="tag" style="left:48%;top:44%">一緒に設定</span>
+        <span class="tag" style="left:28%;top:52%">オンライン</span>
+      </div>
+    </div>
+
+    <div class="step rv">
+      <div class="txt">
+        <div class="eyebrow">STEP 01</div>
+        <h3>体験</h3>
+        <p>60〜90分。お困りごとを伺いながら、その場で LP のたたき台を作ってお見せします。「AI で何ができるか」を、御社の仕事で確かめていただく時間です。</p>
+        <div class="price">オンライン <em>無料</em>　／ 訪問 3万円</div>
+        <p style="font-size:12.5px">訪問での体験は、1か月以内に導入をご依頼いただければ差し引きます。</p>
+      </div>
+      <div class="media"><video src="media/step1.mp4" poster="media/s1a.jpg" autoplay muted loop playsinline preload="metadata"></video><span class="cap">その場で LP のたたき台を作ります</span></div>
+    </div>
+
+    <div class="step rv">
+      <div class="txt">
+        <div class="eyebrow">STEP 02</div>
+        <h3>導入</h3>
+        <p>やりたいことに合わせて内容と金額をご提案し、現地またはオンラインで一緒に仕組みを作ります。アカウントはすべて御社の名義です。</p>
+        <div class="price">5万円〜 <span style="font-weight:400;color:var(--sub);font-size:12.5px">（税別・オンラインの場合）</span></div>
+      </div>
+      <div class="media"><video src="media/step2.mp4" poster="media/s2a.jpg" autoplay muted loop playsinline preload="metadata"></video><span class="cap">SNS・LINE・返事の下書きを自動化</span></div>
+      <div class="carousel-wrap">
+        <div class="carousel">
+          <div class="mcard"><div class="k">MENU 1</div><h4>LP の仕上げ・公開</h4><p>文章と写真を整え、問い合わせフォームつきで公開。サーバー代は無料。</p><div class="p">5万〜10万円</div></div>
+          <div class="mcard"><div class="k">OPTION</div><h4>問い合わせの返事の下書き</h4><p>LP に来た問い合わせへの返事を AI が下書きします。</p><div class="p">＋5万円</div></div>
+          <div class="mcard"><div class="k">MENU 2</div><h4>SNS の自動投稿</h4><p>Instagram・X・YouTube などの投稿づくりと予約を自動化。</p><div class="p">10万〜15万円</div></div>
+          <div class="mcard"><div class="k">MENU 3</div><h4>LINE で顧客フォロー</h4><p>自動の返事・予約・お客さまへの定期的な配信を組みます。</p><div class="p">20万〜40万円</div></div>
+          <div class="mcard"><div class="k">SET</div><h4>まとめてのご依頼</h4><p>MENU 1〜3 をまとめてご依頼いただく場合は割り引きます。</p><div class="p">お見積もり</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step rv">
+      <div class="txt">
+        <div class="eyebrow">STEP 03</div>
+        <h3>フォロー</h3>
+        <p>動きを確かめていただいて完了です。そのあとも、動かなくなったときの対応や小さな直しを、月額またはスポットでお受けします。</p>
+        <div class="price">月 <em>2万円</em>〜 ／ スポット 1回2万円</div>
+      </div>
+      <div class="media"><video src="media/step3.mp4" poster="media/s3a.jpg" autoplay muted loop playsinline preload="metadata"></video><span class="cap">画面越しでも、困ったときにすぐ相談</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO WAYS -->
+<section class="bg-alt">
+  <div class="wrap rv">
+    <div class="eyebrow">Two ways</div>
+    <h2 class="h">隣で一緒に。画面越しでも。</h2>
+    <p class="lead">進め方は2つ。訪問は「初回だけ」「毎回」など、回数を自由に選べます。</p>
+    <div class="ways">
+      <div class="dcard"><span class="no">01</span><span class="glow"></span>
+        <div class="big">On-site</div><h3>現地対応</h3>
+        <p>担当者がお伺いし、隣で一緒に操作・設定します。パソコンが苦手な方、社員の方にも直接教えてほしい会社に。</p>
+        <div class="fee">メニュー料金 ＋ 訪問料 1回3万円（3時間まで）</div></div>
+      <div class="dcard"><span class="no">02</span><span class="glow" style="background:linear-gradient(120deg,#2D5BD3,#7aa2ff)"></span>
+        <div class="big">Online</div><h3>オンラインフォロー</h3>
+        <p>画面共有・遠隔操作で設定します。パソコンをある程度使える方、遠方の会社に。</p>
+        <div class="fee">メニュー料金のみ</div></div>
+    </div>
+    <p class="note">交通費は、東京23区・川崎市・横浜市などは訪問料に含みます。そのほかの関東の地域は実費、関東以外は事前にお見積もりします。3時間を超える場合は1時間ごとに1万円です。</p>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price">
+  <div class="wrap rv">
+    <div class="eyebrow">Price</div>
+    <h2 class="h">導入のあとのフォローと、毎月かかる費用。</h2>
+    <p class="lead">料金はすべて税別です。AI の利用料などは御社から各社へ直接お支払いいただくので、弊社がお金を預かることはありません。</p>
+    <div class="plists">
+      <div class="plist">
+        <h3>導入のあとのフォロー</h3>
+        <div class="row"><b>月額ライト</b><span>動かなくなったときの対応、月1回30分の相談</span><div class="v">月2万円</div></div>
+        <div class="row"><b>月額スタンダード</b><span>小さな直し・足しを月2件まで、チャットで相談</span><div class="v">月4万〜5万円<small>現地つき 月7万〜8万円</small></div></div>
+        <div class="row"><b>スポット相談</b><span>困ったときに1回（オンライン1時間まで）</span><div class="v">1回2万円</div></div>
+      </div>
+      <div class="plist">
+        <h3>毎月かかる費用の例</h3>
+        <div class="row"><b>AI の利用料</b><span>AI の会社へ直接</span><div class="v">月3,000円ほど〜/人</div></div>
+        <div class="row"><b>月額フォロー</b><span>弊社へ（ご希望の方）</span><div class="v">月2万円〜</div></div>
+        <div class="row"><b>ドメイン代</b><span>ドメインの会社へ直接</span><div class="v">年1,500〜3,000円</div></div>
+        <div class="row"><b>サーバー代</b><span>—</span><div class="v">無料</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IN OPERATION -->
+<section id="ops" class="bg-alt">
+  <div class="wrap rv">
+    <div class="sechead">
+      <div><div class="eyebrow">In Operation</div><h2 class="h">私たち自身が、毎日動かしている仕組み。</h2></div>
+      <div class="arrows"><button type="button" data-dir="-1" aria-label="前へ">←</button><button type="button" data-dir="1" aria-label="次へ">→</button></div>
+    </div>
+    <p class="lead">研修の資料ではなく、実際に弊社の仕事で動いている仕組みです。これを御社のお仕事に合わせて作ります。</p>
+    <div class="ops" id="opsList">
+      <div class="op"><span class="freq">毎朝</span><h4>日報の自動まとめ</h4><p>チャットとメールを AI が読み、朝の報告と ToDo を作って届けます。</p><span class="bar"></span></div>
+      <div class="op"><span class="freq">毎日</span><h4>note 記事の自動作成</h4><p>3つのアカウントで、調べものから執筆・画像・予約公開までを自動で。</p><span class="bar"></span></div>
+      <div class="op"><span class="freq">毎日</span><h4>ショート動画の自動作成</h4><p>動画を作り、YouTube に予約公開するところまで動いています。</p><span class="bar"></span></div>
+      <div class="op"><span class="freq">随時</span><h4>メールの返事の下書き</h4><p>届いたメールを読み、返事の下書きを用意。送るのは人が確認してから。</p><span class="bar"></span></div>
+      <div class="op"><span class="freq">毎朝</span><h4>サイトのアクセス集計</h4><p>ホームページの見られ方を毎朝まとめ、予定や案件と一緒に届けます。</p><span class="bar"></span></div>
+      <div class="op"><span class="freq">毎月</span><h4>請求書・経費の書類づくり</h4><p>請求書の作成や、領収書の読み取り・集計を自動で進めます。</p><span class="bar"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISES -->
+<section>
+  <div class="wrap rv">
+    <div class="eyebrow">Promises</div>
+    <h2 class="h">安心してお任せいただくための、4つのお約束。</h2>
+    <div class="proms">
+      <div class="dcard"><span class="no">01</span><div class="big">Your account</div><h3>アカウントは御社の名義</h3><p>LP・SNS・LINE・AI のアカウントは、すべて御社の名義で作ります。</p></div>
+      <div class="dcard"><span class="no">02</span><div class="big">No password</div><h3>パスワードは預かりません</h3><p>パスワードはご本人に入れていただきます。担当者は見ません。</p></div>
+      <div class="dcard"><span class="no">03</span><div class="big">Draft first</div><h3>AI が勝手に送りません</h3><p>AI が作るのは下書きまで。送るのは御社が確認してからです。</p></div>
+      <div class="dcard"><span class="no">04</span><div class="big">No deposit</div><h3>お金は預かりません</h3><p>AI の利用料などは、御社のアカウントから直接お支払いいただきます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="bg-alt">
+  <div class="wrap rv">
+    <div class="eyebrow">Flow</div>
+    <h2 class="h">ご依頼の流れ</h2>
+    <div class="flow">
+      <div><span class="en">01</span><h4>体験</h4><p>オンラインは無料。その場で LP のたたき台をお見せします。</p></div>
+      <div><span class="en">02</span><h4>お見積もり</h4><p>やりたいことに合わせて、内容と金額をご提案します。</p></div>
+      <div><span class="en">03</span><h4>発注書</h4><p>作るもの・期間・料金を確かめ合います。</p></div>
+      <div><span class="en">04</span><h4>設定</h4><p>現地またはオンラインで、一緒に仕組みを作ります。</p></div>
+      <div><span class="en">05</span><h4>確認・完了</h4><p>動きを確かめていただき、完了です。</p></div>
+      <div><span class="en">06</span><h4>フォロー</h4><p>必要な方は、月額やスポットで相談できます。</p></div>
+    </div>
+    <p class="note">期間は目安です。一社一社に丁寧に向き合うため、ご依頼が重なる時期は、開始の時期をご相談させていただく場合があります。</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap rv">
+    <div class="eyebrow">FAQ</div>
+    <h2 class="h">あらかじめ、知っておいていただきたいこと。</h2>
+    <div class="faq">
+      <details><summary>パソコンが苦手でも大丈夫ですか？</summary><p>大丈夫です。現地対応なら、担当者が隣に座って一緒に操作します。使い方の手順書もお渡しします。</p></details>
+      <details><summary>AI が間違えることはありませんか？</summary><p>AI の文章には、間違いや言い過ぎた表現が混じることがあります。そのため AI は下書きまでとし、外に出す前の最終確認は御社でお願いしています。</p></details>
+      <details><summary>今のホームページやドメインはどうなりますか？</summary><p>今お使いのドメイン（会社のアドレス）はそのまま活かせます。まずは LP だけを別の住所（例：lp.御社のドメイン）に置くので、今のホームページやメールには影響しません。</p></details>
+      <details><summary>導入したあと、動かなくなることはありますか？</summary><p>SNS・LINE・AI の会社が仕様や料金を変えると、仕組みが動かなくなることがあります。直しは月額フォローの範囲か、お見積もりで対応します。また、定期的に動く仕組みは、パソコンの電源が入っている間だけ動きます。</p></details>
+      <details><summary>Windows のパソコンでも使えますか？</summary><p>使える仕組みと、内容によって調整が必要な仕組みがあります。体験のときに、御社のパソコンで確かめます。</p></details>
+      <details><summary>お客さまへのお知らせ配信もできますか？</summary><p>できます。メールや LINE でお知らせを配るときは、受け取りに同意したお客さまだけに配る形で設定します。</p></details>
+      <details><summary>AI の使い方を学びたいのですが。</summary><p>私たちは御社の仕事に AI を入れるところを担当します。使い方を体系的に学びたい方には、学びの場をご紹介します。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- MONITOR -->
+<section id="monitor" class="bg-alt">
+  <div class="wrap rv">
+    <div class="mon">
+      <div>
+        <span class="badge">先着2社さま限定</span>
+        <h2 class="h">無料モニターを<br>募集しています。</h2>
+        <p class="lead">サービス開始を記念して、LP の作成・公開を無料でお受けします。導入の様子を、実例として紹介させていただける方が対象です。</p>
+        <p class="lead">お申し込みの順に、内容を伺ってから決めさせていただきます。3社目からは通常の料金でお受けします。</p>
+        <div style="margin-top:26px"><a href="#apply" class="btn">申し込みフォームへ <span class="arr">→</span></a></div>
+      </div>
+      <dl>
+        <div><dt>募集</dt><dd>先着2社（2026年12月31日までのお申し込み）</dd></div>
+        <div><dt>地域</dt><dd>東京23区・川崎市・横浜市など（訪問できる範囲）</dd></div>
+        <div><dt>無料の範囲</dt><dd>LP 1ページの作成・公開まで</dd></div>
+        <div><dt>訪問</dt><dd>1回まで（3時間以内）。ほかの打ち合わせはオンライン</dd></div>
+        <div><dt>直し</dt><dd>公開までに2回まで</dd></div>
+        <div><dt>ご負担いただくもの</dt><dd>ドメイン代（年1,500〜3,000円ほど）、写真・ロゴ・説明文などの素材のご用意</dd></div>
+        <div><dt>完了の目安</dt><dd>2027年1月末までに公開</dd></div>
+        <div><dt>条件</dt><dd>会社名・感想・導入の様子を、実例として紹介させていただくこと</dd></div>
+        <div><dt>含まないもの</dt><dd>問い合わせの返事の下書き、SNS の自動投稿、LINE、月額フォロー（ご希望があれば通常料金でご提案します）</dd></div>
+      </dl>
+    </div>
+    <form class="apply" id="apply" action="https://formspree.io/f/meaoeaed" method="POST" novalidate>
+      <h3>無料モニター・体験のお申し込み</h3>
+      <p class="sub">内容を確かめて、2営業日以内に担当者からメールでご連絡します。まだ迷っている段階のご相談も歓迎です。</p>
+      <input type="hidden" name="_subject" value="【NW AI Garage】無料モニター・体験のお申し込み">
+      <input type="hidden" name="サービス" value="NW AI Garage">
+      <p class="gotcha" aria-hidden="true"><label>この欄は入力しないでください<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+      <div class="fgrid">
+        <div class="full"><label>ご希望<em>必須</em></label>
+          <div class="choices">
+            <label><input type="radio" name="ご希望" value="無料モニター（LP作成）" required checked>無料モニター（LP 作成）</label>
+            <label><input type="radio" name="ご希望" value="オンライン体験（無料）">オンライン体験（無料）</label>
+            <label><input type="radio" name="ご希望" value="訪問での体験（3万円）">訪問での体験（3万円）</label>
+            <label><input type="radio" name="ご希望" value="まずは相談したい">まずは相談したい</label>
+          </div></div>
+        <div><label for="f-co">会社名・お店の名前<em>必須</em></label><input id="f-co" type="text" name="会社名・お店の名前" required autocomplete="organization"></div>
+        <div><label for="f-name">お名前<em>必須</em></label><input id="f-name" type="text" name="お名前" required autocomplete="name"></div>
+        <div><label for="f-mail">メールアドレス<em>必須</em></label><input id="f-mail" type="email" name="email" required autocomplete="email"></div>
+        <div><label for="f-tel">電話番号<i>任意</i></label><input id="f-tel" type="tel" name="電話番号" autocomplete="tel"></div>
+        <div><label for="f-biz">業種<i>任意</i></label><input id="f-biz" type="text" name="業種" placeholder="例：カフェ、美容室、工務店、士業"></div>
+        <div><label for="f-area">地域<em>必須</em></label><select id="f-area" name="地域" required><option value="">選んでください</option><option>東京23区</option><option>川崎市</option><option>横浜市</option><option>そのほかの関東</option><option>関東以外</option></select></div>
+        <div class="full"><label for="f-msg">お困りごと・やりたいこと<i>任意</i></label><textarea id="f-msg" name="お困りごと・やりたいこと" placeholder="例：問い合わせの返事に時間がかかる／SNS を続けたい／ホームページがない"></textarea></div>
+      </div>
+      <div class="fsubmit"><button type="submit" class="btn">この内容で申し込む <span class="arr">→</span></button><span class="fstatus" id="fstatus" role="status" aria-live="polite" hidden></span></div>
+      <p class="fnote">お預かりした個人情報は<a href="/privacy/">プライバシーポリシー</a>に沿って取り扱います。</p>
+    </form>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <img class="poster" src="media/wave.jpg" alt="" aria-hidden="true">
+  <video src="media/wave.mp4" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="wrap">
+    <div>
+      <h2>まずは60分、<br>御社の仕事を聞かせてください。</h2>
+      <p>オンラインの体験は無料です。その場で、御社の LP のたたき台をお見せします。</p>
+    </div>
+    <a href="#apply" class="btn white">体験を申し込む <span class="arr">→</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a href="#" class="logo"><span class="mark" aria-hidden="true"><i></i><b></b><s></s></span>NW AI Garage</a>
+        <p>小規模事業者のための AI 導入サポート。<br>運営：有限会社シン・ワールド（Corporation NW）</p>
+        <a href="#monitor" class="btn">体験を申し込む <span class="arr">→</span></a>
+      </div>
+      <div><h5>サービス</h5><ul><li><a href="#concept">Garageとは</a></li><li><a href="#service">体験・導入・フォロー</a></li><li><a href="#price">料金</a></li></ul></div>
+      <div><h5>安心のために</h5><ul><li><a href="#ops">私たちの実例</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#monitor">無料モニター</a></li></ul></div>
+      <div><h5>運営</h5><ul><li><a href="/">会社情報</a></li><li><a href="/agent/">NW agent</a></li><li><a href="/mobile/">NW Mobile</a></li><li><a href="/tonaritabi/">となり旅</a></li><li><a href="/privacy/">プライバシーポリシー</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 有限会社シン・ワールド</span><span>写真・動画は AI で生成したイメージです</span></div>
+  </div>
+</footer>
+
+<script>
+// header border
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>10),{passive:true});
+// tabs
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===t.dataset.p));
+}));
+// carousel arrows
+const ops=document.getElementById('opsList');
+const [prev,next]=document.querySelectorAll('.arrows button');
+function upd(){prev.disabled=ops.scrollLeft<4;next.disabled=ops.scrollLeft+ops.clientWidth>=ops.scrollWidth-4}
+document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>ops.scrollBy({left:(+b.dataset.dir)*284,behavior:'smooth'})));
+ops.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// form
+const fm=document.getElementById('apply'),fst=document.getElementById('fstatus'),fb=fm.querySelector('button[type=submit]');
+const say=(t,st)=>{fst.textContent=t;fst.dataset.state=st;fst.hidden=false};
+fm.addEventListener('submit',async e=>{
+  e.preventDefault(); if(!fm.reportValidity())return;
+  fb.disabled=true; say('送信中…','sending');
+  try{const r=await fetch(fm.action,{method:'POST',body:new FormData(fm),headers:{Accept:'application/json'}});
+    if(!r.ok)throw 0; fm.reset(); say('お申し込みを受け付けました。2営業日以内にご連絡します。','ok');
+    if(window.gtag)gtag('event','generate_lead',{form:'ai_garage_apply'});
+  }catch(_){fb.disabled=false; say('送信できませんでした。時間をおいて、もう一度お試しください。','ng')}
+});
+</script>
+</body>
+</html>
