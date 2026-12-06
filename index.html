@@ -708,7 +708,7 @@ fm.addEventListener('submit',async e=>{
   e.preventDefault(); if(!fm.reportValidity())return;
   fb.disabled=true; say('送信中…','sending');
   try{const r=await fetch(fm.action,{method:'POST',body:new FormData(fm),headers:{Accept:'application/json'}});
-    if(!r.ok)throw 0; fm.reset(); say('お申し込みを受け付けました。2営業日以内にご連絡します。','ok');
+    if(!r.ok)throw 0; fm.reset(); fb.disabled=false; say('お申し込みを受け付けました。2営業日以内にご連絡します。','ok');
     if(window.gtag)gtag('event','generate_lead',{form:'ai_garage_apply'});
   }catch(_){fb.disabled=false; say('送信できませんでした。時間をおいて、もう一度お試しください。','ng')}
 });
