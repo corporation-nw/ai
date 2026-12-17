@@ -1,0 +1,59 @@
+{
+  "before": {
+    "pages": [
+      {
+        "url": "https://cnw2026.com/ai/",
+        "title": "NW AI Garage｜小規模事業者のための AI 集客サポート（横浜・川崎・東京／オンライン）",
+        "description": "NW AI Garage は、小規模事業者のための AI 集客サポートです。SNS から問い合わせにつながる流れを作り、AI で投稿づくりと数字の見直しを毎週回します。",
+        "jsonld_types": [
+          "Answer",
+          "FAQPage",
+          "Organization",
+          "PostalAddress",
+          "Question",
+          "Service",
+          "WebPage"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "url": "https://cnw2026.com/ai/",
+        "file": "index.html",
+        "level": "info",
+        "code": "service_no_offers",
+        "message": "構造化データの Service「NW AI Garage」に料金(offers)がありません。ページに料金表があるなら追加できます"
+      }
+    ]
+  },
+  "after": {
+    "pages": [
+      {
+        "url": "https://cnw2026.com/ai/",
+        "title": "NW AI Garage｜小規模事業者のための AI 集客サポート（横浜・川崎・東京／オンライン）",
+        "description": "NW AI Garage は、小規模事業者のための AI 集客サポートです。SNS から問い合わせにつながる流れを作り、AI で投稿づくりと数字の見直しを毎週回します。",
+        "jsonld_types": [
+          "Answer",
+          "FAQPage",
+          "Organization",
+          "PostalAddress",
+          "Question",
+          "Service",
+          "WebPage"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "url": "https://cnw2026.com/ai/",
+        "file": "index.html",
+        "level": "info",
+        "code": "service_no_offers",
+        "message": "構造化データの Service「NW AI Garage」に料金(offers)がありません。ページに料金表があるなら追加できます"
+      }
+    ]
+  },
+  "sitemap_added": [],
+  "head_changes": [],
+  "visibility": null
+}
