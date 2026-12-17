@@ -47,6 +47,5 @@ jobs:
           title: "【確認してください】SEO・AI検索 週次点検"
           body-path: seo-autopilot/pr_body.md
           add-paths: |
-            **/*.html
-            **/sitemap.xml
+            *.html
             seo-autopilot/reports/**
