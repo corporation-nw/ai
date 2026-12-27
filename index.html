@@ -184,8 +184,11 @@ nav.gn a:hover::after{right:0}
 .arrows button:disabled{border-color:var(--line);color:var(--line);cursor:default}
 .ops{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:6px;scrollbar-width:none}
 .ops::-webkit-scrollbar{display:none}
+.tool{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;margin-top:32px;background:#fff;border-radius:10px;padding:28px 30px}
+.tool>div:first-child{flex:1 1 380px}.tool h3{margin:10px 0 6px;font-size:22px}.tool p{margin:0;font-size:14.5px;line-height:1.85}
+.tool .tl{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.tool .tw{font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
 .op{flex:0 0 272px;scroll-snap-align:start;background:var(--navy2);color:#fff;border-radius:8px;padding:24px;display:flex;flex-direction:column;min-height:228px;position:relative;overflow:hidden}
-.op .freq{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--navy);background:var(--amber);border-radius:4px;padding:2px 9px;align-self:flex-start}
+.op .freq,.tool .freq{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--navy);background:var(--amber);border-radius:4px;padding:2px 9px;align-self:flex-start}
 .op h4{font-size:17px;margin-top:16px;line-height:1.5}
 .op p{font-size:13px;color:#b9c0d0;margin-top:8px}
 .op .bar{position:absolute;right:-26px;bottom:-26px;width:90px;height:90px;border-radius:50%;border:2px solid rgba(159,176,255,.35)}
@@ -750,6 +753,10 @@ footer .logo .wm small{color:#8e97aa}
       <div class="op"><span class="freq">毎朝</span><h4>サイトのアクセス集計</h4><p>ホームページの見られ方を毎朝まとめ、予定や案件と一緒に届けます。</p><button type="button" class="play" data-v="aig08_access" data-t="第8話 ホームページ、ほんまに見られてるんか？"><span class="pi">▶</span>動画で見る<small>第8話</small></button><span class="bar"></span></div>
       <div class="op"><span class="freq">毎月</span><h4>請求書・経費の書類づくり</h4><p>請求書の作成や、領収書の読み取り・集計を自動で進めます。</p><button type="button" class="play" data-v="aig02_keiri" data-t="第2話 レシート、まだ手で打ってるん？"><span class="pi">▶</span>動画で見る<small>第2話</small></button><span class="bar"></span></div>
     </div>
+    <div class="tool">
+      <div><span class="freq">無料ツール</span><h3>原価のれん</h3><p>飲食店の方へ。お店の種類とメニューを押すだけで、一皿の原価と残るお金が分かります。11業種・33品、登録なしで使えます。</p></div>
+      <div class="tl"><a href="genka/" class="btn">原価を計算する <span class="arr">→</span></a><a href="genka/tw/" class="tw" lang="zh-Hant" data-track="成本暖簾（台灣版）">台灣店家專用：成本暖簾</a></div>
+    </div>
   </div>
 </section>
 
@@ -877,7 +884,7 @@ footer .logo .wm small{color:#8e97aa}
         <p>小規模事業者のための AI 集客サポート。<br>運営：有限会社シン・ワールド（Corporation NW）<br>メール：<a class="mail" href="mailto:sales2@cnw2018.com">sales2@cnw2018.com</a><br>note：<a class="mail" href="https://note.com/nw_ai_garage" target="_blank" rel="noopener">note.com/nw_ai_garage</a><br>Instagram：<a class="mail" href="https://www.instagram.com/nw.ai.garage/" target="_blank" rel="noopener">@nw.ai.garage</a><br>Threads：<a class="mail" href="https://www.threads.com/@nw.ai.garage" target="_blank" rel="noopener">@nw.ai.garage</a></p>
         <a href="#monitor" class="btn">診断を申し込む <span class="arr">→</span></a>
       </div>
-      <div><h5>サービス</h5><ul><li><a href="#concept">Garageとは</a></li><li><a href="#service">診断・土台づくり・毎週の改善</a></li><li><a href="#price">料金</a></li></ul></div>
+      <div><h5>サービス</h5><ul><li><a href="#concept">Garageとは</a></li><li><a href="#service">診断・土台づくり・毎週の改善</a></li><li><a href="#price">料金</a></li><li><a href="genka/">原価のれん（無料の原価計算）</a></li></ul></div>
       <div><h5>安心のために</h5><ul><li><a href="#ops">私たちの実例</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#monitor">無料の SNS 診断</a></li><li><a href="https://note.com/nw_ai_garage" target="_blank" rel="noopener">note（実例の記事）</a></li><li><a href="https://www.instagram.com/nw.ai.garage/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.threads.com/@nw.ai.garage" target="_blank" rel="noopener">Threads</a></li></ul></div>
       <div><h5>運営</h5><ul><li><a href="/">会社情報</a></li><li><a href="/agent/">NW agent</a></li><li><a href="/mobile/">NW Mobile</a></li><li><a href="/tonaritabi/">となり旅</a></li><li><a href="/privacy/">プライバシーポリシー</a></li></ul></div>
     </div>
