@@ -1,0 +1,139 @@
+{
+  "before": {
+    "pages": [
+      {
+        "url": "https://cnw2026.com/ai/genka/",
+        "title": "原価のれん｜2回押すだけで、一皿の利益が分かる",
+        "description": "原価のれん：飲食店の原価と利益がすぐ分かる無料の計算ツール。お店の種類とメニューを押すと、材料費・原価率・残るお金が出ます。11業種33品、登録なしで、材料の量や仕入れ値を自分のお店に合わせて直せます。",
+        "jsonld_types": []
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/tw/",
+        "title": "成本暖簾｜按兩下，就知道一份賺多少",
+        "description": "成本暖簾：台灣餐飲店專用的免費成本計算工具。選擇店型和餐點，立刻算出材料成本、成本率和毛利。收錄手搖飲、早餐店、便當店等11種店型、33道餐點，免註冊，用量和進貨價都能改成自己店裡的數字。",
+        "jsonld_types": []
+      },
+      {
+        "url": "https://cnw2026.com/ai/",
+        "title": "NW AI Garage｜小規模事業者のための AI 集客サポート（横浜・川崎・東京／オンライン）",
+        "description": "NW AI Garage は、小規模事業者のための AI 集客サポートです。SNS から問い合わせにつながる流れを作り、AI で投稿づくりと数字の見直しを毎週回します。",
+        "jsonld_types": [
+          "Answer",
+          "FAQPage",
+          "Organization",
+          "PostalAddress",
+          "Question",
+          "Service",
+          "WebPage"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "url": "https://cnw2026.com/ai/genka/",
+        "file": "genka/index.html",
+        "level": "info",
+        "code": "jsonld_missing",
+        "message": "構造化データ(JSON-LD)がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/",
+        "file": "genka/index.html",
+        "level": "info",
+        "code": "faq_no_schema",
+        "message": "画面に FAQ があるのに、構造化データの FAQPage がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/tw/",
+        "file": "genka/tw/index.html",
+        "level": "info",
+        "code": "jsonld_missing",
+        "message": "構造化データ(JSON-LD)がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/tw/",
+        "file": "genka/tw/index.html",
+        "level": "info",
+        "code": "faq_no_schema",
+        "message": "画面に FAQ があるのに、構造化データの FAQPage がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/",
+        "file": "index.html",
+        "level": "info",
+        "code": "service_no_offers",
+        "message": "構造化データの Service「NW AI Garage」に料金(offers)がありません。ページに料金表があるなら追加できます"
+      }
+    ]
+  },
+  "after": {
+    "pages": [
+      {
+        "url": "https://cnw2026.com/ai/genka/",
+        "title": "原価のれん｜2回押すだけで、一皿の利益が分かる",
+        "description": "原価のれん：飲食店の原価と利益がすぐ分かる無料の計算ツール。お店の種類とメニューを押すと、材料費・原価率・残るお金が出ます。11業種33品、登録なしで、材料の量や仕入れ値を自分のお店に合わせて直せます。",
+        "jsonld_types": []
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/tw/",
+        "title": "成本暖簾｜按兩下，就知道一份賺多少",
+        "description": "成本暖簾：台灣餐飲店專用的免費成本計算工具。選擇店型和餐點，立刻算出材料成本、成本率和毛利。收錄手搖飲、早餐店、便當店等11種店型、33道餐點，免註冊，用量和進貨價都能改成自己店裡的數字。",
+        "jsonld_types": []
+      },
+      {
+        "url": "https://cnw2026.com/ai/",
+        "title": "NW AI Garage｜小規模事業者のための AI 集客サポート（横浜・川崎・東京／オンライン）",
+        "description": "NW AI Garage は、小規模事業者のための AI 集客サポートです。SNS から問い合わせにつながる流れを作り、AI で投稿づくりと数字の見直しを毎週回します。",
+        "jsonld_types": [
+          "Answer",
+          "FAQPage",
+          "Organization",
+          "PostalAddress",
+          "Question",
+          "Service",
+          "WebPage"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "url": "https://cnw2026.com/ai/genka/",
+        "file": "genka/index.html",
+        "level": "info",
+        "code": "jsonld_missing",
+        "message": "構造化データ(JSON-LD)がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/",
+        "file": "genka/index.html",
+        "level": "info",
+        "code": "faq_no_schema",
+        "message": "画面に FAQ があるのに、構造化データの FAQPage がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/tw/",
+        "file": "genka/tw/index.html",
+        "level": "info",
+        "code": "jsonld_missing",
+        "message": "構造化データ(JSON-LD)がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/genka/tw/",
+        "file": "genka/tw/index.html",
+        "level": "info",
+        "code": "faq_no_schema",
+        "message": "画面に FAQ があるのに、構造化データの FAQPage がありません"
+      },
+      {
+        "url": "https://cnw2026.com/ai/",
+        "file": "index.html",
+        "level": "info",
+        "code": "service_no_offers",
+        "message": "構造化データの Service「NW AI Garage」に料金(offers)がありません。ページに料金表があるなら追加できます"
+      }
+    ]
+  },
+  "sitemap_added": [],
+  "head_changes": [],
+  "visibility": null
+}
